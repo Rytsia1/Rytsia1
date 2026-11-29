@@ -127,11 +127,11 @@
   <line x1="38" y1="446" x2="382" y2="446" stroke="#1e293b" stroke-width="1"/>
   <rect x="38" y="460" width="344" height="114" rx="8" fill="#0d1117" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1.1"/>
   <text x="54" y="481" class="quest-badge">[ ACTIVE QUEST // LATEST PUSH ]</text>
-  <text x="54" y="501" class="quest-sub">Rytsia1/NarutoSim  @e8c4e6f</text>
-  <text x="54" y="524" class="quest-title">feat: initialize Naruto simulation game</text><text x="54" y="543" class="quest-title">with core systems, UI screens, and t...</text>
+  <text x="54" y="501" class="quest-sub">Capstone-Ceria/apotekasahan  @87a5585</text>
+  <text x="54" y="524" class="quest-title">Merge pull request #5 from</text><text x="54" y="543" class="quest-title">Capstone-Ceria/docs/contoh-respons-api</text>
   <rect x="38" y="586" width="344" height="36" rx="6" fill="#0d1117" stroke="#1e293b" stroke-width="1"/>
   <text x="52" y="608" class="quest-foot">BRANCH: main</text>
-  <text x="368" y="608" text-anchor="end" class="quest-foot">PUSHED: 2026-11-26</text>
+  <text x="368" y="608" text-anchor="end" class="quest-foot">PUSHED: 2026-11-28</text>
 
   <!-- Bottom Right Card: Adventure Log -->
   <rect x="416" y="408" width="484" height="230" rx="10" fill="#131924" stroke="#1e293b" stroke-width="1.2"/>
