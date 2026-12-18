@@ -127,11 +127,11 @@
   <line x1="38" y1="446" x2="382" y2="446" stroke="#1e293b" stroke-width="1"/>
   <rect x="38" y="460" width="344" height="114" rx="8" fill="#0d1117" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1.1"/>
   <text x="54" y="481" class="quest-badge">[ ACTIVE QUEST // LATEST PUSH ]</text>
-  <text x="54" y="501" class="quest-sub">Rytsia1/Ascendance  @3e7726e</text>
-  <text x="54" y="524" class="quest-title">feat: add chapter 2 story content,</text><text x="54" y="543" class="quest-title">tests, save manager UI, and scene lo...</text>
+  <text x="54" y="501" class="quest-sub">Capstone-Ceria/apotekasahan  @de26869</text>
+  <text x="54" y="524" class="quest-title">Merge pull request #18 from</text><text x="54" y="543" class="quest-title">Capstone-Ceria/feat/riwayat-transaks...</text>
   <rect x="38" y="586" width="344" height="36" rx="6" fill="#0d1117" stroke="#1e293b" stroke-width="1"/>
   <text x="52" y="608" class="quest-foot">BRANCH: main</text>
-  <text x="368" y="608" text-anchor="end" class="quest-foot">PUSHED: 2026-12-15</text>
+  <text x="368" y="608" text-anchor="end" class="quest-foot">PUSHED: 2026-12-17</text>
 
   <!-- Bottom Right Card: Adventure Log -->
   <rect x="416" y="408" width="484" height="230" rx="10" fill="#131924" stroke="#1e293b" stroke-width="1.2"/>
